@@ -45,30 +45,6 @@
   <img alt="Ferramentas" src="https://skillicons.dev/icons?i=docker,git,github,githubactions" />
 </p>
 
-## 📌 Projetos em destaque
-
-| Projeto | Descrição | Stack |
-| --- | --- | --- |
-| [movie-hub](https://github.com/mathsant/movie-hub) | Catálogo de filmes mobile com autenticação, busca em tempo real, elenco e favoritos persistentes | React Native, Expo, TMDB API |
-| [sdd-kit](https://github.com/mathsant/sdd-kit) | Kit pessoal de Spec-Driven Development para Claude Code, baseado no github/spec-kit | Shell |
-| [cash-flow-dotnet-api](https://github.com/mathsant/cash-flow-dotnet-api) | Gerenciamento de despesas pessoais | C#, .NET |
-| [barber-boss-api](https://github.com/mathsant/barber-boss-api) | Gestão de faturas para barbearias | C#, .NET |
-| [api-golang-fiber-gorm](https://github.com/mathsant/api-golang-fiber-gorm) | API de estudos com Fiber e GORM | Go |
-| [golang-grpc](https://github.com/mathsant/golang-grpc) | Comunicação entre serviços com gRPC | Go |
-
-> Também trabalho em projetos privados (app de orçamentos para oficinas, plataforma de hospedagem pet, entre outros). Fale comigo para saber mais.
-
-## 📊 GitHub
-
-<p align="center">
-  <img height="170" alt="Estatísticas" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mathsant&theme=default" />
-  <img height="170" alt="Linguagens mais usadas" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mathsant&theme=default" />
-</p>
-
-<p align="center">
-  <img alt="Sequência de contribuições" src="https://streak-stats.demolab.com/?user=mathsant&hide_border=true" />
-</p>
-
 ## 🤝 Vamos conversar?
 
 Aberto a trocar ideia sobre código, arquitetura e oportunidades. Me chama no [LinkedIn](https://www.linkedin.com/in/matheussilva-/).

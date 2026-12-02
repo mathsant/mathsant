@@ -61,8 +61,12 @@
 ## 📊 GitHub
 
 <p align="center">
-  <img height="170" alt="Estatísticas" src="https://github-readme-stats.vercel.app/api?username=mathsant&show_icons=true&theme=transparent&hide_border=true" />
-  <img height="170" alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mathsant&layout=compact&theme=transparent&hide_border=true" />
+  <img height="170" alt="Estatísticas" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mathsant&theme=default" />
+  <img height="170" alt="Linguagens mais usadas" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mathsant&theme=default" />
+</p>
+
+<p align="center">
+  <img alt="Sequência de contribuições" src="https://streak-stats.demolab.com/?user=mathsant&hide_border=true" />
 </p>
 
 ## 🤝 Vamos conversar?

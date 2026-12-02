@@ -1,18 +1,70 @@
-### I'm Matheus, nice to meet you! ✌️
-<br/>
+<h1 align="center">Oi, eu sou o Matheus 👋</h1>
 
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matheussilva-/)
+<p align="center">
+  Desenvolvedor full-stack · Back-end com Node/TypeScript, .NET e Go · Mobile com React Native, Flutter e SwiftUI
+</p>
 
-### My Tech's
+<p align="center">
+  <a href="https://www.linkedin.com/in/matheussilva-/">
+    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
+  </a>
+</p>
 
-<div style="display: inline_block"><br/>
-    <img align="center" alt="Node.js" src="https://img.shields.io/badge/Node.js-43853D?style=flat&logo=node.js&logoColor=white">
-    <img align="center" alt="Typescript" src="https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white">
-    <img align="center" alt="React Native" src="https://img.shields.io/badge/React%20Native-20232A?style=flat&logo=react&logoColor=61DAFB">
-    <img align="center" alt=".NET" src="https://img.shields.io/badge/platform-.NET-%23512BD4.svg?style=flat&logo=dotnet">
-    <br />
-    <img align="center" alt="C#" src="https://img.shields.io/badge/language-C%23-%23239120.svg?style=flat&logo=c-sharp">
-    <img align="center" alt="GraphQL" src="https://img.shields.io/badge/GraphQL-E10098?style=flat&logo=graphql&logoColor=white">
-    <img align="center" alt="Kafka" src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat&logo=apache-kafka&logoColor=white">
-    <img align="center" alt="Mongo" src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white">
-</div><br/>
+---
+
+## 🚀 Sobre mim
+
+- 🔭 Construindo produtos completos: API, web e app mobile
+- 🧱 Gosto de arquitetura em camadas, contratos de API bem definidos e testes de verdade (Testcontainers, Vitest)
+- 🤖 Explorando desenvolvimento orientado a especificação (SDD) com Claude Code
+- 🌱 Estudando sempre: Go, gRPC, mensageria e sistemas distribuídos
+
+## 🛠️ Tecnologias
+
+**Linguagens**
+
+<p>
+  <img alt="TypeScript" src="https://skillicons.dev/icons?i=ts,js,cs,go,dart,swift" />
+</p>
+
+**Back-end & dados**
+
+<p>
+  <img alt="Back-end" src="https://skillicons.dev/icons?i=nodejs,fastify,dotnet,graphql,postgres,mongodb,redis,kafka,prisma" />
+</p>
+
+**Front-end & mobile**
+
+<p>
+  <img alt="Front-end" src="https://skillicons.dev/icons?i=react,nextjs,tailwind,flutter" />
+</p>
+
+**Ferramentas**
+
+<p>
+  <img alt="Ferramentas" src="https://skillicons.dev/icons?i=docker,git,github,githubactions" />
+</p>
+
+## 📌 Projetos em destaque
+
+| Projeto | Descrição | Stack |
+| --- | --- | --- |
+| [movie-hub](https://github.com/mathsant/movie-hub) | Catálogo de filmes mobile com autenticação, busca em tempo real, elenco e favoritos persistentes | React Native, Expo, TMDB API |
+| [sdd-kit](https://github.com/mathsant/sdd-kit) | Kit pessoal de Spec-Driven Development para Claude Code, baseado no github/spec-kit | Shell |
+| [cash-flow-dotnet-api](https://github.com/mathsant/cash-flow-dotnet-api) | Gerenciamento de despesas pessoais | C#, .NET |
+| [barber-boss-api](https://github.com/mathsant/barber-boss-api) | Gestão de faturas para barbearias | C#, .NET |
+| [api-golang-fiber-gorm](https://github.com/mathsant/api-golang-fiber-gorm) | API de estudos com Fiber e GORM | Go |
+| [golang-grpc](https://github.com/mathsant/golang-grpc) | Comunicação entre serviços com gRPC | Go |
+
+> Também trabalho em projetos privados (app de orçamentos para oficinas, plataforma de hospedagem pet, entre outros). Fale comigo para saber mais.
+
+## 📊 GitHub
+
+<p align="center">
+  <img height="170" alt="Estatísticas" src="https://github-readme-stats.vercel.app/api?username=mathsant&show_icons=true&theme=transparent&hide_border=true" />
+  <img height="170" alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mathsant&layout=compact&theme=transparent&hide_border=true" />
+</p>
+
+## 🤝 Vamos conversar?
+
+Aberto a trocar ideia sobre código, arquitetura e oportunidades. Me chama no [LinkedIn](https://www.linkedin.com/in/matheussilva-/).

@@ -24,7 +24,7 @@
 **Linguagens**
 
 <p>
-  <img alt="TypeScript" src="https://skillicons.dev/icons?i=ts,js,cs,go,dart" />
+  <img alt="TypeScript" src="https://skillicons.dev/icons?i=ts,js,go,dart" />
 </p>
 
 **Back-end & dados**

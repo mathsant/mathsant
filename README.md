@@ -30,7 +30,7 @@
 **Back-end & dados**
 
 <p>
-  <img alt="Back-end" src="https://skillicons.dev/icons?i=nodejs,dotnet,graphql,postgres,mongodb,redis,kafka,prisma" />
+  <img alt="Back-end" src="https://skillicons.dev/icons?i=nodejs,graphql,postgres,mongodb,redis,kafka,prisma" />
 </p>
 
 **Front-end & mobile**
